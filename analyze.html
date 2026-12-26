@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyze Resume | AI Resume Analyzer</title>
+    <link rel="stylesheet" href="./project.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo"><span>AI</span> Resume Analyzer</div>
+
+        <p class="menu-title">MENU</p>
+
+        <a href="dashboard.html" class="menu-item">🏠 Dashboard</a>
+        <a href="analyze.html" class="menu-item active">📄 Analyze Resume</a>
+        <a href="index.html" class="menu-item">🌐 Home Page</a>
+
+        <div class="sidebar-bottom">
+            <p>AI Resume Analyzer</p>
+            <small>College Major Project</small>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-topbar">
+            <h2>Resume Analysis</h2>
+            <div class="user-profile">
+                <div class="user-avatar">U</div>
+                <span>Welcome, User</span>
+            </div>
+        </header>
+
+        <section class="analyze-heading">
+            <h1>Analyze Your Resume</h1>
+            <p>Upload your resume and select your desired job role.</p>
+        </section>
+
+        <!-- Upload Form -->
+        <section class="analyze-container">
+
+            <form id="resumeForm">
+
+                <div class="form-group">
+                    <label for="userName">Full Name</label>
+                    <input type="text" id="userName"
+                    placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="jobRole">Select Job Role</label>
+
+                    <select id="jobRole" required>
+                        <option value="">Choose your job role</option>
+                        <option value="Web Developer">Web Developer</option>
+                        <option value="Java Developer">Java Developer</option>
+                        <option value="Python Developer">Python Developer</option>
+                        <option value="Software Engineer">Software Engineer</option>
+                        <option value="Frontend Developer">Frontend Developer</option>
+                        <option value="Data Analyst">Data Analyst</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Upload Your Resume</label>
+
+                    <div class="file-upload">
+                        <div class="upload-symbol">📄</div>
+
+                        <h3>Upload Your Resume</h3>
+
+                        <p>Choose a PDF or TXT file from your device</p>
+
+                        <input type="file" id="resumeFile"
+                        accept=".pdf,.txt" required>
+
+                        <label for="resumeFile" class="choose-file">
+                            Choose File
+                        </label>
+
+                        <p id="fileName">No file selected</p>
+                    </div>
+                </div>
+
+                <button type="submit" class="analyze-btn">
+                    Analyze Resume →
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

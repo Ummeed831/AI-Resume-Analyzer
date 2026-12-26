@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Result | AI Resume Analyzer</title>
+    <link rel="stylesheet" href="./project.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo"><span>AI</span> Resume Analyzer</div>
+
+        <p class="menu-title">MENU</p>
+
+        <a href="dashboard.html" class="menu-item">
+            🏠 Dashboard
+        </a>
+
+        <a href="analyze.html" class="menu-item">
+            📄 Analyze Resume
+        </a>
+
+        <a href="index.html" class="menu-item">
+            🌐 Home Page
+        </a>
+
+        <div class="sidebar-bottom">
+            <p>AI Resume Analyzer</p>
+            <small>College Major Project</small>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-topbar">
+            <h2>Analysis Report</h2>
+
+            <div class="user-profile">
+                <div class="user-avatar">U</div>
+                <span id="profileName">Welcome, User</span>
+            </div>
+        </header>
+
+        <!-- Heading -->
+        <section class="result-heading">
+            <p>RESUME ANALYSIS COMPLETE</p>
+            <h1>Your Resume Report</h1>
+            <span id="candidateInfo">Candidate Report</span>
+        </section>
+
+        <!-- Score Section -->
+        <section class="result-score-card">
+
+            <div class="score-details">
+                <p>YOUR RESUME SCORE</p>
+                <h2 id="scoreText">0%</h2>
+                <h3 id="scoreMessage">Analyzing your profile</h3>
+                <p id="scoreDescription">
+                    Your resume analysis report is ready.
+                </p>
+            </div>
+
+            <div class="result-circle" id="scoreCircle">
+                <span id="circleScore">0%</span>
+            </div>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="result-stats">
+
+            <div class="result-stat-card">
+                <span>🎯</span>
+                <p>Job Role</p>
+                <h3 id="jobRoleResult">-</h3>
+            </div>
+
+            <div class="result-stat-card">
+                <span>✓</span>
+                <p>Skills Detected</p>
+                <h3 id="detectedCount">0</h3>
+            </div>
+
+            <div class="result-stat-card">
+                <span>⚠</span>
+                <p>Missing Skills</p>
+                <h3 id="missingCount">0</h3>
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+        <section class="result-grid">
+
+            <div class="result-box">
+                <h2>✓ Detected Skills</h2>
+                <p>Skills found in your resume.</p>
+                <div id="detectedSkills" class="skill-list"></div>
+            </div>
+
+            <div class="result-box">
+                <h2>! Missing Skills</h2>
+                <p>Suggested skills for your selected role.</p>
+                <div id="missingSkills" class="skill-list"></div>
+            </div>
+
+        </section>
+
+        <!-- Suggestions -->
+        <section class="suggestion-box">
+
+            <h2>💡 Resume Improvement Suggestions</h2>
+
+            <ul id="suggestions">
+                <li>Analyzing your resume...</li>
+            </ul>
+
+        </section>
+
+        <!-- Buttons -->
+        <div class="result-buttons">
+
+            <a href="analyze.html" class="primary-btn">
+                Analyze Another Resume
+            </a>
+
+            <button onclick="window.print()" class="print-btn">
+                Download / Print Report
+            </button>
+
+            <a href="dashboard.html" class="secondary-btn">
+                Back to Dashboard
+            </a>
+
+        </div>
+
+        <p class="result-note">
+            Note: This is a basic rule-based resume analysis.
+            The score is an estimated indicator, not a hiring guarantee.
+        </p>
+
+    </main>
+
+</div>
+
+<script src="js/result.js"></script>
+
+</body>
+</html>
